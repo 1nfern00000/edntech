@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDN Tech - CTRL ALT ELITE</title>
+    <link rel="icon" type="image/png" href="Pics/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="vanta-bg"></div>
+
+    <div id="preloader" class="preloader">
+        <p class="preloader-output"></p>
+        <span class="cursor">_</span>
+    </div>
+
+    <div id="app-container" class="app-container">
+        <header class="main-header">
+            <img src="Pics/logo.png" alt="EDN Tech Logo" class="logo">
+            <div class="language-selector">
+                <button class="lang-option active" data-lang="en">English</button>
+                <button class="lang-option" data-lang="af">Afrikaans</button>
+                <button class="lang-option" data-lang="edn">EDNese</button>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <div class="intro-text">
+                <p data-lang-en="EDN Tech is your go‑to for insurance‑approved mobile, tablet, computer, and smart device repairs — backed by a 3‑year workmanship guarantee that says, “We mean business.” Whether it’s a cracked phone screen, a coffee‑drowned laptop, a stubborn smartwatch, or a tablet that’s decided to retire early, we’ll get it back in action. And if you’re a pensioner, teacher, or charity? Labour’s on us. Always." data-lang-af="EDN Tech is jou eerste keuse vir versekering‑goedgekeurde herstelwerk aan selfone, tablette, rekenaars en slimtoestelle — met ’n 3‑jaar waarborg op vakmanskap wat sê: “Ons bedoel besigheid.” Of dit nou ’n gekraakte foon­skerm is, ’n skootrekenaar wat koffie geproe het, ’n slimhorlosie wat weier om te werk, of ’n tablet wat vroeër aftree — ons kry dit weer aan die gang. En as jy ’n pensioentrekker, onderwyser of liefdadigheidsorganisasie is? Arbeid is op ons. Altyd.">EDN Tech is your go‑to for insurance‑approved mobile, tablet, computer, and smart device repairs — backed by a 3‑year workmanship guarantee that says, “We mean business.” Whether it’s a cracked phone screen, a coffee‑drowned laptop, a stubborn smartwatch, or a tablet that’s decided to retire early, we’ll get it back in action. And if you’re a pensioner, teacher, or charity? Labour’s on us. Always.</p>
+            </div>
+
+            <div class="tile-grid">
+                </div>
+        </main>
+    </div>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content-wrapper">
+            <button class="modal-close-btn">&times;</button>
+            <button class="modal-home-btn" data-lang-en="Home" data-lang-af="Tuisblad">Home</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    
+    <div id="ednese-interface">
+        <div id="terminal-output"></div>
+        <div id="prompt-line">
+            <span id="prompt">EDN_Tech:~$&nbsp;</span>
+            <input type="text" id="terminal-input" autofocus autocomplete="off">
+        </div>
+    </div>
+
+    <div id="dino-modal" class="modal-overlay game-modal">
+        <div class="modal-content-wrapper">
+            <button class="modal-close-btn">&times;</button>
+            <div class="modal-body" style="padding:0; height: 100%;">
+                 <iframe src="https://cdn.rawgit.com/wayou/t-rex-runner/master/index.html"></iframe>
+            </div>
+            <div class="game-exit-prompt">Press ESC or click the 'X' to exit</div>
+        </div>
+    </div>
+
+    <div id="star-wars-crawl">
+        <div class="fade"></div>
+        <section class="star-wars">
+            <div class="crawl">
+                <div class="title">
+                    <p>Episode IV</p>
+                    <h1>A NEW FIX</h1>
+                </div>
+                <p>A long time ago —well, not that long, and not that far either —in the Eden District of Mossel Bay… A quiet rebellion ignited. The Tech Empire, bloated by greed and planned obsolescence, had declared war on repair. Manufacturers sealed their service bays, refused parts, and told users to “just upgrade.” Devices were abandoned —cracked screens, drowned laptops, smartwatches blinking their last. But from the coastal shadows of the Garden Route, a rebel cell rose. EDN Tech. Insurance-approved. Warranty-safe. Armed with genuine parts, a 3‑year workmanship guarantee, and a refusal to let good tech die. They did not ask permission. They did not wait for firmware. They simply… fixed things. Phones, tablets, laptops, wearables —if it had a chip, a screen, or a battery, they brought it back from the brink. Their allies? Pensioners, teachers, charities —the unsung heroes of the Republic. For them, labour was always free. Because kindness is the ultimate upgrade. Their mission? To restore balance to the tech force. To defy the tyranny of “just buy a new one.” To rescue data, revive devices, and make the Eden District safe for tech once more. They are not a franchise. They are not a genius bar. They are EDN Tech. Fixers of the forgotten. Guardians of the glitch. Champions of second chances. They operate from a hidden outpost —Unit 3, JB Warehouse, just off the N2 hyperlane. They answer distress calls day and night. They make insurance claims painless. They speak fluent Linux, macOS, and Android. They even do house calls —because not all heroes wear tool belts. This is not a business. This is a rebellion. This…is the repair awakening.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
